@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Repaso Examen</title>
+</head>
+<body>
+    <h1>Mi Página de Repaso</h1>
+
+    <!-- Lista ordenada con 3 materias favoritas -->
+    <h2>Mis 3 materias favoritas</h2>
+    <ol>
+        <li>Programación</li>
+        <li>Matemática</li>
+        <li>Inglés</li>
+    </ol>
+
+    <!-- Lista desordenada con 3 comidas que te gustan -->
+    <h2>Comidas que me gustan</h2>
+    <ul>
+        <li>Pizza</li>
+        <li>Hamburguesa</li>
+        <li>Empanadas</li>
+    </ul>
+
+    <!-- Lista anidada: Lenguajes de Programación -> Ejemplos -->
+    <h2>Lenguajes de Programación</h2>
+    <ul>
+        <li>Lenguajes de Programación
+            <ul>
+                <li>Python</li>
+                <li>JavaScript</li>
+                <li>Java</li>
+            </ul>
+        </li>
+    </ul>
+
+    <!-- Tabla con Nombre, Edad, Hobby -->
+    <h2>Tabla de Datos</h2>
+    <table border="1">
+        <tr>
+            <th>Nombre</th>
+            <th>Edad</th>
+            <th>Hobby</th>
+        </tr>
+        <tr>
+            <td>Ana</td>
+            <td>17</td>
+            <td>Dibujar</td>
+        </tr>
+        <tr>
+            <td>Luis</td>
+            <td>18</td>
+            <td>Jugar al fútbol</td>
+        </tr>
+        <tr>
+            <td>María</td>
+            <td>17</td>
+            <td>Escuchar música</td>
+        </tr>
+    </table>
+
+    <!-- Formulario con campos solicitados -->
+    <h2>Formulario</h2>
+    <form>
+        <!-- Campo de texto para nombre -->
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre"><br><br>
+
+        <!-- Campo de email -->
+        <label for="email">Correo:</label>
+        <input type="email" id="email" name="email"><br><br>
+
+        <!-- Lista desplegable con rol -->
+        <label for="rol">Rol:</label>
+        <select id="rol" name="rol">
+            <option value="estudiante">Estudiante</option>
+            <option value="profesor">Profesor</option>
+            <option value="invitado">Invitado</option>
+        </select><br><br>
+
+        <!-- Botón enviar -->
+        <input type="submit" value="Enviar">
+    </form>
+
+</body>
+</html>
